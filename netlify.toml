@@ -1,0 +1,5 @@
+[[headers]]
+  for = "app-debug.apk"
+  [headers.values]
+    Content-Type = "application/vnd.android.package-archive"
+    Cache-Control = "public, max-age=3600"
